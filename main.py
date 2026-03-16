@@ -48,7 +48,7 @@ print(f"Happy Numbers Count: {len(happy_numbers)}")
 
 
 
-#python program to find sum of first and last digit of an integer
+#4.python program to find sum of first and last digit of an integer
 
 def sum_first_last_digit(n):  # defining the function
     n_str = str(n)
